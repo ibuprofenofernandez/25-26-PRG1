@@ -40,13 +40,14 @@ class MaquinaCambio {
         porDevolver = porDevolver - billetes2 * BILLETE_2;
 
         String mensajeFinal = "";
-        mensajeFinal = mensajeFinal + ((billetes100 > 0) ? (billetes100 + " billete(s) de 100 ") + "\n" : "");
-        mensajeFinal = mensajeFinal + ((billetes50 > 0) ? (billetes50 + " billete(s) de 50 ") + "\n" : "");
-        mensajeFinal = mensajeFinal + ((billetes20 > 0) ? (billetes20 + " billete(s) de 20 ") + "\n" : "");
-        mensajeFinal = mensajeFinal + ((billetes10 > 0) ? (billetes10 + " billete(s) de 10 ") + "\n" : "");
-        mensajeFinal = mensajeFinal + ((billetes5 > 0) ? (billetes5 + " billete(s) de 5 ") + "\n" : "");
-        mensajeFinal = mensajeFinal + ((billetes2 > 0) ? (billetes2 + " billete(s) de 2 ") + "\n" : "");
-        mensajeFinal = mensajeFinal + ((porDevolver > 0) ? (porDevolver + " billete(s) de 1 ") + "\n" : "");
+        mensajeFinal = mensajeFinal
+                + ((billetes100 > 0) ? (billetes100 + " billete" + ((billetes100 == 1) ? "" : "s") + " de 100 ") + "\n" : "");
+        mensajeFinal = mensajeFinal + ((billetes50 > 0) ? (billetes50 + " billete" + ((billetes50 == 1) ? "" : "s") + " de 50 ") + "\n" : "");
+        mensajeFinal = mensajeFinal + ((billetes20 > 0) ? (billetes20 + " billete" + ((billetes20 == 1) ? "" : "s") + " de 20 ") + "\n" : "");
+        mensajeFinal = mensajeFinal + ((billetes10 > 0) ? (billetes10 + " billete" + ((billetes10 == 1) ? "" : "s") + " de 10 ") + "\n" : "");
+        mensajeFinal = mensajeFinal + ((billetes5 > 0) ? (billetes5 + " billete" + ((billetes5 == 1) ? "" : "s") +  " de 5 ") + "\n" : "");
+        mensajeFinal = mensajeFinal + ((billetes2 > 0) ? (billetes2 + " billete" + ((billetes2 == 1) ? "" : "s") +  " de 2 ") + "\n" : "");
+        mensajeFinal = mensajeFinal + ((porDevolver > 0) ? (porDevolver + " billete" + ((billetes2 == 1) ? "" : "s") +  " de 1 ") + "\n" : "");
 
         System.out.println(mensajeFinal);
     }
